@@ -8,6 +8,7 @@ namespace RainbowAssets.Utils
         MoveToWaypoint, 
         CancelMovement, 
         ChasePlayer,
-        PrintMessage
+        PrintMessage,
+        TestSliderAndEnum
     }
 }

@@ -11,6 +11,7 @@ namespace RainbowAssets.Utils
         DieEvent,
         PlayerInChaseRange,
         PlayerInAttackRange,
-        SuspicionFinished
+        SuspicionFinished,
+        TestSliderAndEnum
     }
 }

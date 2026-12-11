@@ -32,7 +32,7 @@ namespace RainbowAssets.StateMachine.Editor
         [OnOpenAsset]
         static bool OnStateMachineOpened(int instanceID, int line)
         {
-            StateMachine stateMachine = EditorUtility.InstanceIDToObject(instanceID) as StateMachine;
+            StateMachine stateMachine = EditorUtility.EntityIdToObject(instanceID) as StateMachine;
 
             if (stateMachine != null)
             {

@@ -39,6 +39,7 @@ namespace RainbowAssets.Utils.Editor
             }
 
             SerializedProperty parameterZero = parameters.GetArrayElementAtIndex(0);
+            SerializedProperty parameterOne = parameters.GetArrayElementAtIndex(1);
             EAction selectedAction = (EAction)action.enumValueIndex;
 
             if (selectedAction == EAction.PrintMessage)
@@ -49,6 +50,12 @@ namespace RainbowAssets.Utils.Editor
             if (selectedAction == EAction.PlayAnimation)
             {
                 GameGUIUtlity.DrawTextField(container, parameterZero, "Animation Name");
+            }
+
+            if (selectedAction == EAction.TestSliderAndEnum)
+            {
+                GameGUIUtlity.DrawSlider(container, parameterZero, "Amount", 0f, 10f);
+                GameGUIUtlity.DrawEnum<GameGUIUtlity.EExampleMode>(container, parameterOne, "Mode");
             }
         }
     }

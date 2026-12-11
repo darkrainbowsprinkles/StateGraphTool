@@ -222,7 +222,11 @@ MonoBehaviour:
     parameters:
     - 
     - 
-  onExitActions: []
+  onExitActions:
+  - action: 6
+    parameters:
+    - 0
+    - Slow
 --- !u!114 &8475013577419875017
 MonoBehaviour:
   m_ObjectHideFlags: 0

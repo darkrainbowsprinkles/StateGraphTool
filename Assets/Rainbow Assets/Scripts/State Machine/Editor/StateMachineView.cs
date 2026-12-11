@@ -7,10 +7,9 @@ using System.Collections.Generic;
 
 namespace RainbowAssets.StateMachine.Editor
 {
-    public class StateMachineView : GraphView
+    [UxmlElement("StateMachineView")]
+    public partial class StateMachineView : GraphView
     {
-        new class UxmlFactory : UxmlFactory<StateMachineView, UxmlTraits> { }
-
         StateMachine stateMachine;
         StateMachineController controller;
 
